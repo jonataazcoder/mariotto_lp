@@ -19,3 +19,7 @@ Tudo fica no objeto `CONFIG` no fim do `index.html`:
 
 ## Regras (CFM)
 Sem antes e depois, sem promessa de resultado. Prazo só como "a partir de 3 meses" e com "varia de pessoa para pessoa". O resultado do teste diz que não é diagnóstico.
+
+## Licenças
+
+Ícones de homem e mulher: [Material Symbols](https://fonts.google.com/icons) (Google, Apache 2.0).

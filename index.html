@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Descubra em que fase está a sua queda | Instituto Mariotto Murta</title>
-<meta name="description" content="Teste gratuito de 1 minuto: descubra em que fase está a sua queda de cabelo e fale com a equipe médica do Instituto Mariotto Murta em São Paulo ou no Rio de Janeiro.">
+<meta name="description" content="Em 1 minuto, descubra em que fase está a sua queda de cabelo e fale com a equipe médica do Instituto Mariotto Murta em São Paulo ou no Rio de Janeiro.">
 <meta name="theme-color" content="#f7f5f1">
 <meta property="og:title" content="Descubra em que fase está a sua queda">
-<meta property="og:description" content="Teste gratuito de 1 minuto. Unidades São Paulo e Rio de Janeiro.">
+<meta property="og:description" content="Descubra em que fase está a sua queda. Unidades São Paulo e Rio de Janeiro.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="/favicon.png" type="image/png">
@@ -49,7 +49,7 @@ h1{font-size:clamp(28px,7.4vw,48px);line-height:1.08;letter-spacing:-.02em;font-
 .opt{background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;transition:border-color .2s,background .2s,transform .12s}
 .opt:hover{border-color:#cfc7ba}.opt:active{transform:scale(.98)}
 .opt.sel{border-color:var(--ink);background:#faf8f4}
-.opt svg{width:64px;height:64px}
+.opt svg{width:64px;height:64px}.gender .opt svg{width:84px;height:84px}
 .opt b{font-weight:600;font-size:15px;line-height:1.2}
 .opt small{color:var(--mut);font-size:12.5px;line-height:1.25}
 .opt.row{flex-direction:row;text-align:left;padding:12px 14px;gap:14px}
@@ -121,7 +121,7 @@ footer p{margin:0 0 6px}
 <main>
 <div class="hero">
   <div>
-    <p class="eyebrow">Teste gratuito · 1 minuto</p>
+    <p class="eyebrow">Avaliação capilar · 1 minuto</p>
     <h1>Descubra em que fase está a sua queda</h1>
     <p class="sub">Responda algumas perguntas rápidas e fale direto com a equipe médica da unidade São Paulo ou Rio de Janeiro.</p>
     <ul class="trust">
@@ -269,7 +269,9 @@ function hourglass(level){ // level 0..3: quanto já desceu de areia
    '<path d="M'+(32-bot*0.62)+' 55h'+(bot*1.24)+'L32 '+(55-bot)+'z" fill="'+sand+'"/>'+
    '<path d="M32 30v'+(25-bot)+'" stroke="'+sand+'" stroke-width="1.4"/>');
 }
-function person(f){return svg('0 0 64 64','<circle cx="32" cy="24" r="11" '+S+'/>'+(f?'<path d="M21 24c0-9 5-14 11-14s11 5 11 14v14M21 24v14" '+S+'/>':'<path d="M21.5 21c2-7 6-10 10.5-10s8.5 3 10.5 10" '+S+'/>')+'<path d="M14 56c2-10 9-15 18-15s16 5 18 15" '+S+'/>')}
+// Ícones "man" e "woman" do Material Symbols Rounded, peso 300 (Google, licença Apache 2.0, https://fonts.google.com/icons)
+var PM='M419.23-118.85v-242.69h-46.54q-12.26 0-20.55-8.29-8.29-8.3-8.29-20.55v-218.39q0-23.5 17.09-40.59 17.1-17.1 40.6-17.1h156.92q23.5 0 40.6 17.1 17.09 17.09 17.09 40.59v218.39q0 12.25-8.29 20.55-8.29 8.29-20.55 8.29h-46.54v242.69q0 12.26-8.32 20.56-8.31 8.29-20.6 8.29h-64q-12.29 0-20.46-8.29-8.16-8.3-8.16-20.56ZM480.08-734q-28.7 0-48.77-20.18-20.08-20.17-20.08-48.51 0-28.69 20-48.77 20-20.08 48.69-20.08 28.7 0 48.77 20 20.08 20 20.08 48.5t-20 48.77q-20 20.27-48.69 20.27Z',PW='M417.69-118.85v-198.84h-75.15q-14.57 0-23.71-12.12-9.14-12.11-4.14-25.73l90.39-272.84q7.97-23.73 28.93-36.91 20.95-13.17 45.89-13.17 24.95 0 45.98 13.17 21.03 13.18 29.04 36.91l90.39 272.84q5 13.62-4.14 25.73-9.14 12.12-23.71 12.12h-75.15v198.84q0 12.52-8.17 20.69Q525.98-90 513.46-90h-66.92q-12.52 0-20.68-8.16-8.17-8.17-8.17-20.69Zm13.69-635.5q-20.15-20.34-20.15-48.61t20.15-48.42q20.16-20.16 48.62-20.16 28.46 0 48.62 20.16 20.15 20.15 20.15 48.42 0 28.27-20.15 48.61Q508.46-734 480-734q-28.46 0-48.62-20.35Z';
+function person(f){return svg('0 -960 960 960','<path d="'+(f?PW:PM)+'" fill="#a8895c"/>')}
 var IC={
  nunca:svg('0 0 64 64','<path d="M32 54V30" '+S+'/><path d="M32 34c-10 0-16-6-16-16 10 0 16 6 16 16ZM32 30c0-9 5-15 15-15 0 10-6 15-15 15Z" '+S+'/>'),
  prod:svg('0 0 64 64','<rect x="22" y="20" width="20" height="34" rx="5" '+S+'/><path d="M26 20v-6h12v6M22 32h20" '+S+'/>'),
@@ -305,7 +307,7 @@ var WOM=[
 /* Opções */
 function card(v,ic,b,sm,row){return '<button type="button" class="opt'+(row?' row':'')+'" data-v="'+v+'">'+ic+'<span><b>'+b+'</b>'+(sm?'<br><small>'+sm+'</small>':'')+'</span></button>'}
 $('#o1').innerHTML=[['menos de 6 meses','Menos de 6 meses',0],['de 6 meses a 2 anos','6 meses a 2 anos',1],['de 2 a 5 anos','2 a 5 anos',2],['mais de 5 anos','Mais de 5 anos',3]].map(function(o){return card(o[0],hourglass(o[2]),o[1])}).join('');
-$('#o2').innerHTML=card('homem',person(0),'Homem')+card('mulher',person(1),'Mulher');
+$('#o2').className+=' gender';$('#o2').innerHTML=card('homem',person(0),'Homem')+card('mulher',person(1),'Mulher');
 $('#o4').innerHTML=card('nunca tratou',IC.nunca,'Nunca tratei','',1)+card('já usou produtos ou remédios por conta',IC.prod,'Já usei produtos ou remédios','Por conta própria',1)+card('já fez tratamento com médico',IC.med,'Já tratei com médico','',1);
 $('#o5').innerHTML=CONFIG.units.map(function(u){return card(u.id,IC[u.id],u.name,u.id==='sp'?'Itaim Bibi':'Barra da Tijuca')}).join('');
 function renderHeads(){var L=A.sexo==='mulher'?WOM:MEN,g=A.sexo==='mulher'?'w':'m';$('#o3').innerHTML=L.map(function(it,i){return '<button type="button" class="opt" data-i="'+i+'" aria-label="'+it.t+': '+it.d+'">'+head(g+i,it.s)+'<span><b>'+it.t+'</b><br><small>'+it.d+'</small></span></button>'}).join('');$('#o3').className='grid g3 heads'+(A.sexo==='mulher'?'':'')}
